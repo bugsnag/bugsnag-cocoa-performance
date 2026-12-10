@@ -74,6 +74,7 @@ void ResourceAttributes::configure(BugsnagPerformanceConfiguration *config) noex
 
 void ResourceAttributes::preStartSetup() noexcept {
     cachedAttributes_ = @{
+        @"bugsnag.app.platform": @"ios",
         @"bugsnag.app.bundle_version": bundleVersion_,
 
         // https://opentelemetry.io/docs/reference/specification/resource/semantic_conventions/deployment_environment/
