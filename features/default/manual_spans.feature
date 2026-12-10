@@ -29,6 +29,7 @@ Feature: Manual creation of spans
     * every span bool attribute "bugsnag.app.in_foreground" is true
     * every span string attribute "net.host.connection.type" equals "wifi"
     * every span bool attribute "bugsnag.span.first_class" is true
+    * the trace payload field "resourceSpans.0.resource" string attribute "bugsnag.app.platform" equals "ios"
     * the trace payload field "resourceSpans.0.resource" string attribute "bugsnag.app.bundle_version" equals "30"
     * the trace payload field "resourceSpans.0.resource" string attribute "deployment.environment" equals "staging"
     * the trace payload field "resourceSpans.0.resource" string attribute "device.id" equals the stored value "bugsnag_device_id"
@@ -56,6 +57,7 @@ Feature: Manual creation of spans
     * every span string attribute "net.host.connection.type" equals "wifi"
     * every span bool attribute "bugsnag.span.first_class" is true
     * every span string attribute "TestString" equals "test"
+    * the trace payload field "resourceSpans.0.resource" string attribute "bugsnag.app.platform" equals "ios"
     * the trace payload field "resourceSpans.0.resource" string attribute "bugsnag.app.bundle_version" equals "30"
     * the trace payload field "resourceSpans.0.resource" string attribute "deployment.environment" equals "staging"
     * the trace payload field "resourceSpans.0.resource" string attribute "device.manufacturer" equals "Apple"
@@ -256,6 +258,7 @@ Feature: Manual creation of spans
     * every span bool attribute "bugsnag.app.in_foreground" is true
     * every span string attribute "net.host.connection.type" equals "wifi"
     * every span bool attribute "bugsnag.span.first_class" is true
+    * the trace payload field "resourceSpans.0.resource" string attribute "bugsnag.app.platform" equals "ios"
     * the trace payload field "resourceSpans.0.resource" string attribute "bugsnag.app.bundle_version" equals "30"
     * the trace payload field "resourceSpans.0.resource" string attribute "deployment.environment" equals "staging"
     * the trace payload field "resourceSpans.0.resource" string attribute "device.id" exists
