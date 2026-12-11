@@ -265,6 +265,7 @@
 		CB68FABC2A3C4208005B2CDB /* PersistentDeviceIDTest.mm in Sources */ = {isa = PBXBuildFile; fileRef = CB68FABB2A3C4208005B2CDB /* PersistentDeviceIDTest.mm */; };
 		CB747D1F299E4984003CA1B4 /* SpanOptionsTests.mm in Sources */ = {isa = PBXBuildFile; fileRef = CB747D1E299E4984003CA1B4 /* SpanOptionsTests.mm */; };
 		CB747D21299E5458003CA1B4 /* TimeTests.mm in Sources */ = {isa = PBXBuildFile; fileRef = CB747D20299E5458003CA1B4 /* TimeTests.mm */; };
+		7BC95F474B6B2F024055A6EF /* NetworkInternalRequestTests.mm in Sources */ = {isa = PBXBuildFile; fileRef = DFB879D2D6D190DFF4C32F7F /* NetworkInternalRequestTests.mm */; };
 		CB78819C29E587CE00A58906 /* BugsnagPerformanceLibrary.mm in Sources */ = {isa = PBXBuildFile; fileRef = CB78819A29E587CE00A58906 /* BugsnagPerformanceLibrary.mm */; };
 		CB78819D29E587CE00A58906 /* BugsnagPerformanceLibrary.h in Headers */ = {isa = PBXBuildFile; fileRef = CB78819B29E587CE00A58906 /* BugsnagPerformanceLibrary.h */; };
 		CB7881A129E698BF00A58906 /* PhasedStartup.h in Headers */ = {isa = PBXBuildFile; fileRef = CB78819F29E698BF00A58906 /* PhasedStartup.h */; };
@@ -702,6 +703,7 @@
 		CB68FABB2A3C4208005B2CDB /* PersistentDeviceIDTest.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = PersistentDeviceIDTest.mm; sourceTree = "<group>"; };
 		CB747D1E299E4984003CA1B4 /* SpanOptionsTests.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = SpanOptionsTests.mm; sourceTree = "<group>"; };
 		CB747D20299E5458003CA1B4 /* TimeTests.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = TimeTests.mm; sourceTree = "<group>"; };
+		DFB879D2D6D190DFF4C32F7F /* NetworkInternalRequestTests.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NetworkInternalRequestTests.mm; sourceTree = "<group>"; };
 		CB78819A29E587CE00A58906 /* BugsnagPerformanceLibrary.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = BugsnagPerformanceLibrary.mm; sourceTree = "<group>"; };
 		CB78819B29E587CE00A58906 /* BugsnagPerformanceLibrary.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BugsnagPerformanceLibrary.h; sourceTree = "<group>"; };
 		CB78819F29E698BF00A58906 /* PhasedStartup.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PhasedStartup.h; sourceTree = "<group>"; };
@@ -1099,6 +1101,7 @@
 				CB2B8A9A2A0924A50054FBBE /* SpanTests.mm */,
 				098FC87A2D3FD095001B627D /* TestHelpers.h */,
 				CB747D20299E5458003CA1B4 /* TimeTests.mm */,
+				DFB879D2D6D190DFF4C32F7F /* NetworkInternalRequestTests.mm */,
 				09B473092B2313570024CF11 /* WeakSpansListTests.mm */,
 				CB0AD75A295F27DD002A3FB6 /* WorkerTests.mm */,
 			);
@@ -2096,6 +2099,7 @@
 				09E313042BF363020081F219 /* CrossTalkTests.mm in Sources */,
 				E1240FF0307E39390052F7AE /* SpanLifecycleHandlerTests.mm in Sources */,
 				CB747D21299E5458003CA1B4 /* TimeTests.mm in Sources */,
+				7BC95F474B6B2F024055A6EF /* NetworkInternalRequestTests.mm in Sources */,
 				0122C27129019CEF002D243C /* OtlpTraceEncodingTests.mm in Sources */,
 				098FC8792D3FADFE001B627D /* SpanAttributesTests.mm in Sources */,
 				962F80F229DB03A400BE82BC /* PerformanceMicrobenchmarkTests.swift in Sources */,

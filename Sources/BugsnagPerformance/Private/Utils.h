@@ -137,6 +137,26 @@ static inline NSURLRequest *getTaskRequest(NSURLSessionTask *task, NSError **err
 }
 
 /**
+ * Set by the Bugsnag error monitoring SDK (bugsnag-cocoa) on its own requests: event and session delivery,
+ * internal error reports and the remote config fetch. Must match BSGInternalRequestPropertyKey in
+ * bugsnag-cocoa's BugsnagApiClient.m.
+ */
+static NSString * const BSGInternalRequestPropertyKey = @"com.bugsnag.internal-request";
+
+/**
+ * Returns true if the request was sent by the Bugsnag error monitoring SDK for its own use, so it must not be
+ * recorded as one of the app's network requests.
+ *
+ * The marker is an NSURLProtocol property: it lives only on the in-memory request and is never sent to the server.
+ */
+static inline bool BSGIsBugsnagInternalRequest(NSURLRequest *request) {
+    if (request == nil) {
+        return false;
+    }
+    return [NSURLProtocol propertyForKey:BSGInternalRequestPropertyKey inRequest:request] != nil;
+}
+
+/**
  * Returns the Bugsnag dictionary from the given info dictionary, or nil if there is none.
  *
  * This will look for both "Bugsnag" and "bugsnag" keys, preferring "Bugsnag" if both are present.

@@ -235,6 +235,11 @@ NetworkLifecycleHandlerImpl::canTraceTask(NSURLSessionTask *task) noexcept {
         return false;
     }
     
+    if (BSGIsBugsnagInternalRequest(req)) {
+        BSGLogTrace(@"Task %@ is the Bugsnag SDK's own request to %@, so we won't trace it", task.class, url);
+        return false;
+    }
+    
     return true;
 }
 
