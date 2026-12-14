@@ -1,6 +1,10 @@
 Changelog
 =========
 
+## Unreleased
+
+* Added `bugsnag.app.platform` resource attribute. [#612](https://github.com/bugsnag/bugsnag-cocoa-performance/pull/612)
+
 ## 5.0.0 (2026-10-19)
 
 ### Enhancements
