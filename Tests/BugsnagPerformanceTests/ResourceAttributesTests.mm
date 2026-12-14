@@ -72,4 +72,10 @@ using namespace bugsnag;
     XCTAssertFalse([modelId containsString:@"\0"]);
 }
 
+- (void)testAppPlatform {
+    auto attributes = [self resourceAttributesWithConfig:self.config]->get();
+    XCTAssertEqualObjects(attributes[@"bugsnag.app.platform"], @"ios");
+}
+
+
 @end
